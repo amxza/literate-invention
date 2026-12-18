@@ -1,0 +1,13 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+  grid-template-rows: repeat(3, 100px);  /* 3 rows, each 100px tall */
+  gap: 10px;                             /* Space between cells */
+}
+
+.grid-item {
+  background-color: #4a90e2;
+  color: white;
+  display: grid;
+  place-items: center; /* Centers content horizontally and vertically */
+}
